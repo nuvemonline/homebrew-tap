@@ -4,18 +4,18 @@
 class Nuveminsure < Formula
   desc "CLI do nuvem.insure: backup centralizado pelo terminal e por agentes de IA"
   homepage "https://nuvem.insure/"
-  version "0.6.0"
+  version "0.7.0"
 
   # Binários assinados (ECDSA) e, no macOS, notarizados; servidos pela api do produto.
   if OS.mac?
     url "https://api.nuvem.insure/cli/download/v#{version}/darwin/arm64"
-    sha256 "fa6de412699e690a12d864aacff9ccad8ae9a230fa99da50d3a99ba21fc09128"
+    sha256 "b00bf56902571fc11a7013689e48cd2965640bf463d3fefe3c6c8b2aa80a0707"
   elsif Hardware::CPU.arm?
     url "https://api.nuvem.insure/cli/download/v#{version}/linux/arm64"
-    sha256 "c26f474e45939cb4e645cf5ca879f7e645f9e48cec8bea9abf5ae6778dfe2860"
+    sha256 "47190ad8013ffc356480c431c42c52eb73b32b63661edc5d0aac01471dcc7a14"
   else
     url "https://api.nuvem.insure/cli/download/v#{version}/linux/amd64"
-    sha256 "4b568a71004d090d8fcfc286ea06d3b035e7eea24b8f8228d91ba4f6e1814eed"
+    sha256 "5e159cdab453e6f8ecdcb98dbbe320fe7c69418605c859528781ccece7f9fb91"
   end
 
   livecheck do
