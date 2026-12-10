@@ -4,18 +4,18 @@
 class Nuvemcash < Formula
   desc "CLI do nuvem.cash: gestão de custos de nuvem pelo terminal e por agentes de IA"
   homepage "https://nuvem.cash/"
-  version "0.1.1"
+  version "0.2.0"
 
   # Binários assinados (ECDSA) e, no macOS, notarizados; servidos pela api do produto.
   if OS.mac?
     url "https://api.nuvem.cash/cli/download/v#{version}/darwin/arm64"
-    sha256 "208453e0fab54a3d28bc28608c9573ad373bc9bd7a85816c26a6918b0e41caf4"
+    sha256 "ef09c8cea6ccc577d863eefb5ff8e8d5d6a13759e7e602260f42294d76146cf8"
   elsif Hardware::CPU.arm?
     url "https://api.nuvem.cash/cli/download/v#{version}/linux/arm64"
-    sha256 "952c90b6ce8de15df6a7a76252502c036909f92524e109bd14b1fd8c5c4c248e"
+    sha256 "71ef739f33d1ece9617afbbd36cde2fe3447d469d95c92d3285c3584db708183"
   else
     url "https://api.nuvem.cash/cli/download/v#{version}/linux/amd64"
-    sha256 "bc9dfd90703a0a67a6fd851108085e39aeaa233ba185ef8ee75dc9b7ec3faa48"
+    sha256 "e5498a157f5c5758aa6bcef2a0e65fcb18b9e8c84015dc80229e63470b3491fe"
   end
 
   livecheck do
