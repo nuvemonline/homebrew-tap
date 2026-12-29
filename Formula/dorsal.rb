@@ -4,18 +4,18 @@
 class Dorsal < Formula
   desc "CLI do Dorsal: administração comercial da Nuvem.Online por agentes de IA"
   homepage "https://dorsal.nuvem.online/"
-  version "0.1.0"
+  version "0.2.0"
 
   # Binários assinados (ECDSA) e, no macOS, notarizados; servidos pela api do produto.
   if OS.mac?
     url "https://dorsal-api.nuvem.online/cli/download/v#{version}/darwin/arm64"
-    sha256 "2f28b52c4e6263811bf2657f78ba345eb0b7c012e36652c3caf60b1a21b4cba5"
+    sha256 "f418e96e53a8177a9a9b81d7c69a0ddcda6a7795eb5c865347a07a786ea187d5"
   elsif Hardware::CPU.arm?
     url "https://dorsal-api.nuvem.online/cli/download/v#{version}/linux/arm64"
-    sha256 "85556141080496d86406200506ef94a00c320bb29272e5dd8181df7027242c4d"
+    sha256 "9f6cc089e40d2a8fbbcadffcfec97891fd92b85db54ca760912f92aa976a42f7"
   else
     url "https://dorsal-api.nuvem.online/cli/download/v#{version}/linux/amd64"
-    sha256 "1eecf6a1a31016522f16c96e5ccdbe11565d5e1231f4cd5a42f3ad9776fafe88"
+    sha256 "9265541a0ca433ef79882555569733eef770d85add30d9eb8285b57e80a90543"
   end
 
   livecheck do
